@@ -1,0 +1,1090 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aman Nishad | AI Engineer · Generative AI · Agentic AI Developer</title>
+  <meta name="description" content="Portfolio of Aman Nishad — AI Engineer specializing in Generative AI, Agentic AI Workflows, Retrieval-Augmented Generation (RAG), Machine Learning, and Python." />
+  <meta name="keywords" content="Aman Nishad, AI Engineer, Generative AI, Agentic AI Developer, LangChain, LangGraph, RAG, ChromaDB, Machine Learning, Python, Mumbai" />
+  <meta name="author" content="Aman Nishad" />
+  <meta name="theme-color" content="#080B14" />
+
+  <!-- Open Graph / Social Meta Tags -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Aman Nishad | AI Engineer · Generative AI · Agentic AI Developer" />
+  <meta property="og:description" content="I build practical AI-powered applications, intelligent agents, and automation systems using Python, Large Language Models, and modern AI technologies." />
+  <meta property="og:image" content="assets/images/hero-ai-core.jpg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+  <!-- Google Fonts: Inter, Space Grotesk, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6.5.1 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Skip to Content for Accessibility -->
+  <a href="#home" class="skip-link">Skip to main content</a>
+
+  <!-- Page Loader -->
+  <div id="page-loader" class="page-loader" role="status" aria-label="Loading Aman Nishad Portfolio">
+    <div class="loader-inner">
+      <div class="loader-ring"></div>
+      <div class="loader-core">AN</div>
+      <p class="loader-text">Initializing Neural Workspace<span class="loader-dots">...</span></p>
+    </div>
+  </div>
+
+  <!-- Top Scroll Progress Indicator -->
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div id="scroll-progress-bar" class="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Interactive Background Canvas & Ambient Glows -->
+  <canvas id="neural-canvas" class="neural-canvas" aria-hidden="true"></canvas>
+  <div class="ambient-glow ambient-glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow-2" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow-3" aria-hidden="true"></div>
+
+  <!-- =====================================================================
+       4. STICKY NAVIGATION BAR
+       ===================================================================== -->
+  <header id="navbar" class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="nav-brand" aria-label="Aman Nishad Home">
+        <span class="brand-emblem" aria-hidden="true">
+          <i class="fa-solid fa-microchip"></i>
+        </span>
+        <span class="brand-text">AMAN <span class="brand-accent">NISHAD</span></span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions-mobile">
+          <div class="nav-socials">
+            <a href="https://github.com/AmanNishad-ic" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Aman Nishad GitHub Profile">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/aman-nishad-6a0439414/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Aman Nishad LinkedIn Profile">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+          </div>
+          <a href="assets/resume/Aman_Nishad_Resume.pdf" download="Aman_Nishad_Resume.pdf" class="btn btn-resume-nav">
+            <i class="fa-solid fa-file-arrow-down"></i>
+            <span>Download Resume</span>
+          </a>
+        </div>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="nav-socials">
+          <a href="https://github.com/AmanNishad-ic" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub Profile" title="GitHub: AmanNishad-ic">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/aman-nishad-6a0439414/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn Profile" title="LinkedIn: Aman Nishad">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+        </div>
+        <a href="assets/resume/Aman_Nishad_Resume.pdf" download="Aman_Nishad_Resume.pdf" class="btn btn-resume-nav">
+          <i class="fa-solid fa-file-arrow-down"></i>
+          <span>Download Resume</span>
+        </a>
+        <button id="mobile-menu-toggle" class="mobile-menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================================================================
+         5. HERO SECTION
+         =================================================================== -->
+    <section id="home" class="hero-section section-spy">
+      <div class="container hero-grid">
+        <!-- Left Column: Hero Copy & Actions -->
+        <div class="hero-content reveal-up">
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            <span class="status-label">AI Engineer @ Swenta Solutions &middot; Mumbai, India</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="text-gradient">Aman Nishad.</span>
+          </h1>
+
+          <h2 class="hero-subtitle">
+            AI Engineer <span class="divider-pipe">|</span> Generative AI <span class="divider-pipe">|</span> Agentic AI Developer
+          </h2>
+
+          <div class="hero-typing-wrapper" aria-live="polite">
+            <span class="typing-prefix"><i class="fa-solid fa-terminal"></i></span>
+            <span id="typed-output" class="typed-output">Building Intelligent AI Applications</span>
+            <span class="typing-cursor" aria-hidden="true">|</span>
+          </div>
+
+          <p class="hero-description">
+            I build practical AI-powered applications, intelligent agents, and automation systems using Python, Large Language Models, and modern AI technologies.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore My Work</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Let's Connect</span>
+              <i class="fa-regular fa-paper-plane"></i>
+            </a>
+            <a href="assets/resume/Aman_Nishad_Resume.pdf" download="Aman_Nishad_Resume.pdf" class="btn btn-glass">
+              <i class="fa-solid fa-download"></i>
+              <span>Download Resume</span>
+            </a>
+          </div>
+
+          <div class="hero-social-strip">
+            <span class="social-strip-label">Connect:</span>
+            <a href="https://github.com/AmanNishad-ic" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <i class="fa-brands fa-github"></i>
+              <span>GitHub</span>
+              <i class="fa-solid fa-arrow-up-right-from-square external-mini"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/aman-nishad-6a0439414/" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <i class="fa-brands fa-linkedin"></i>
+              <span>LinkedIn</span>
+              <i class="fa-solid fa-arrow-up-right-from-square external-mini"></i>
+            </a>
+            <a href="mailto:amannishad.ic@gmail.com" class="social-pill">
+              <i class="fa-regular fa-envelope"></i>
+              <span>amannishad.ic@gmail.com</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Abstract AI Visual Core & Floating Network Elements -->
+        <div class="hero-visual-wrapper reveal-up" style="transition-delay: 120ms;">
+          <div class="ai-core-stage">
+            <div class="orbit-ring orbit-ring-outer" aria-hidden="true"></div>
+            <div class="orbit-ring orbit-ring-inner" aria-hidden="true"></div>
+
+            <div class="ai-core-card glass-card">
+              <div class="core-card-header">
+                <div class="window-dots">
+                  <span class="dot dot-red"></span>
+                  <span class="dot dot-amber"></span>
+                  <span class="dot dot-green"></span>
+                </div>
+                <span class="core-card-badge">agentic_workflow.py</span>
+                <span class="core-status-online"><i class="fa-solid fa-circle"></i> Active</span>
+              </div>
+
+              <div class="core-image-container">
+                <img src="assets/images/hero-ai-core.jpg" alt="Abstract futuristic AI neural network core representing Generative AI and Agentic workflows" class="core-hero-img" />
+                <div class="core-image-overlay"></div>
+              </div>
+
+              <div class="core-telemetry-grid">
+                <div class="telemetry-item">
+                  <span class="telemetry-key">Architecture</span>
+                  <span class="telemetry-val">LLM + RAG + Multi-Agent</span>
+                </div>
+                <div class="telemetry-item">
+                  <span class="telemetry-key">Core Stack</span>
+                  <span class="telemetry-val">Python &middot; LangChain &middot; ChromaDB</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating AI Network Nodes -->
+            <div class="floating-node node-top-left">
+              <i class="fa-solid fa-brain node-icon cyan"></i>
+              <div>
+                <span class="node-title">Agentic AI</span>
+                <span class="node-sub">LangChain &amp; LangGraph</span>
+              </div>
+            </div>
+
+            <div class="floating-node node-top-right">
+              <i class="fa-solid fa-database node-icon violet"></i>
+              <div>
+                <span class="node-title">RAG Systems</span>
+                <span class="node-sub">ChromaDB &amp; Vector Search</span>
+              </div>
+            </div>
+
+            <div class="floating-node node-bottom-left">
+              <i class="fa-solid fa-gears node-icon blue"></i>
+              <div>
+                <span class="node-title">MLOps &amp; Data</span>
+                <span class="node-sub">Docker &middot; Pandas &middot; Scikit-learn</span>
+              </div>
+            </div>
+
+            <div class="floating-node node-bottom-right">
+              <i class="fa-solid fa-bolt node-icon cyan"></i>
+              <div>
+                <span class="node-title">LLM Engines</span>
+                <span class="node-sub">Mistral &middot; Gemini &middot; Hugging Face</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         6. ABOUT ME SECTION
+         =================================================================== -->
+    <section id="about" class="section section-spy">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-eyebrow"><i class="fa-solid fa-user-astronaut"></i> Profile &amp; Focus</span>
+          <h2 class="section-title">About <span class="text-gradient">Me</span></h2>
+          <p class="section-subtitle">Engineering practical, production-minded AI systems grounded in clean Python architecture.</p>
+        </div>
+
+        <div class="about-layout">
+          <!-- About Narrative Card -->
+          <div class="about-narrative glass-card reveal-up">
+            <div class="narrative-badge">
+              <i class="fa-solid fa-sparkles"></i>
+              <span>AI Engineer &middot; Mumbai, India</span>
+            </div>
+
+            <p class="about-paragraph lead">
+              I'm an AI Engineer passionate about building intelligent applications using Python, Machine Learning, Generative AI, and Agentic AI.
+            </p>
+            <p class="about-paragraph">
+              I have hands-on experience developing LLM-powered applications, Retrieval-Augmented Generation systems, multi-agent research workflows, and automated data processing pipelines.
+            </p>
+            <p class="about-paragraph">
+              I enjoy solving real-world problems through practical AI solutions and continuously exploring modern AI technologies.
+            </p>
+
+            <div class="about-meta-grid">
+              <div class="meta-box">
+                <span class="meta-label">Current Role</span>
+                <span class="meta-value">AI Engineer @ Swenta Solutions</span>
+              </div>
+              <div class="meta-box">
+                <span class="meta-label">Location</span>
+                <span class="meta-value">Mumbai, India</span>
+              </div>
+              <div class="meta-box">
+                <span class="meta-label">Education</span>
+                <span class="meta-value">B.Sc. in Biotechnology (2026)</span>
+              </div>
+              <div class="meta-box">
+                <span class="meta-label">Email</span>
+                <a href="mailto:amannishad.ic@gmail.com" class="meta-value meta-link">amannishad.ic@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="about-links">
+              <a href="https://github.com/AmanNishad-ic" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                <i class="fa-brands fa-github"></i>
+                <span>GitHub Profile</span>
+                <i class="fa-solid fa-arrow-up-right-from-square external-mini"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/aman-nishad-6a0439414/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                <i class="fa-brands fa-linkedin-in"></i>
+                <span>LinkedIn Profile</span>
+                <i class="fa-solid fa-arrow-up-right-from-square external-mini"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- 4 Domain Information Cards -->
+          <div class="about-pillars-grid">
+            <article class="pillar-card glass-card reveal-up">
+              <div class="pillar-icon-wrap blue">
+                <i class="fa-solid fa-microchip"></i>
+              </div>
+              <h3 class="pillar-title">AI Engineering</h3>
+              <p class="pillar-desc">
+                End-to-end engineering of intelligent Python applications, modular API backends, containerized batch workflows, and structured AI pipelines.
+              </p>
+              <div class="pillar-tags">
+                <span>Python</span>
+                <span>FastAPI</span>
+                <span>Streamlit</span>
+                <span>Docker</span>
+              </div>
+            </article>
+
+            <article class="pillar-card glass-card reveal-up" style="transition-delay: 80ms;">
+              <div class="pillar-icon-wrap cyan">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+              </div>
+              <h3 class="pillar-title">Generative AI</h3>
+              <p class="pillar-desc">
+                Building context-aware applications powered by Large Language Models, prompt engineering, document loaders, and high-precision RAG architectures.
+              </p>
+              <div class="pillar-tags">
+                <span>LLMs</span>
+                <span>RAG</span>
+                <span>Mistral</span>
+                <span>Gemini API</span>
+              </div>
+            </article>
+
+            <article class="pillar-card glass-card reveal-up" style="transition-delay: 160ms;">
+              <div class="pillar-icon-wrap violet">
+                <i class="fa-solid fa-diagram-project"></i>
+              </div>
+              <h3 class="pillar-title">Agentic AI</h3>
+              <p class="pillar-desc">
+                Designing autonomous multi-agent workflows that search the web, extract information, synthesize research, and review output quality.
+              </p>
+              <div class="pillar-tags">
+                <span>LangChain</span>
+                <span>LangGraph</span>
+                <span>Multi-Agent</span>
+                <span>Tavily</span>
+              </div>
+            </article>
+
+            <article class="pillar-card glass-card reveal-up" style="transition-delay: 240ms;">
+              <div class="pillar-icon-wrap blue">
+                <i class="fa-solid fa-chart-line"></i>
+              </div>
+              <h3 class="pillar-title">Machine Learning</h3>
+              <p class="pillar-desc">
+                Developing supervised regression and classification models with rigorous data preprocessing, feature engineering, and statistical evaluation.
+              </p>
+              <div class="pillar-tags">
+                <span>Scikit-learn</span>
+                <span>Pandas</span>
+                <span>NumPy</span>
+                <span>Feature Eng.</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         7. TECHNICAL SKILLS SECTION
+         =================================================================== -->
+    <section id="skills" class="section section-alt section-spy">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-eyebrow"><i class="fa-solid fa-layer-group"></i> Core Stack &amp; Capabilities</span>
+          <h2 class="section-title">Technical <span class="text-gradient">Skills</span></h2>
+          <p class="section-subtitle">Organized across Generative AI, Agentic systems, Vector Retrieval, Machine Learning, Data Science, and Backend tooling.</p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Category 1: Programming -->
+          <div class="skill-category-card glass-card reveal-up">
+            <div class="skill-card-head">
+              <div class="skill-cat-icon blue">
+                <i class="fa-brands fa-python"></i>
+              </div>
+              <div>
+                <h3 class="skill-cat-title">Programming</h3>
+                <span class="skill-cat-sub">Core Language Foundation</span>
+              </div>
+              <span class="pulse-indicator" title="Active Domain"></span>
+            </div>
+            <div class="skill-badges-wrap">
+              <div class="skill-chip"><i class="fa-brands fa-python"></i><span>Python</span></div>
+            </div>
+          </div>
+
+          <!-- Category 2: Generative AI -->
+          <div class="skill-category-card glass-card reveal-up" style="transition-delay: 60ms;">
+            <div class="skill-card-head">
+              <div class="skill-cat-icon cyan">
+                <i class="fa-solid fa-brain"></i>
+              </div>
+              <div>
+                <h3 class="skill-cat-title">Generative AI</h3>
+                <span class="skill-cat-sub">Frameworks &amp; Agentic Orchestration</span>
+              </div>
+              <span class="pulse-indicator" title="Active Domain"></span>
+            </div>
+            <div class="skill-badges-wrap">
+              <div class="skill-chip"><i class="fa-solid fa-microchip"></i><span>LLMs</span></div>
+              <div class="skill-chip"><i class="fa-solid fa-terminal"></i><span>Prompt Engineering</span></div>
+              <div class="skill-chip"><i class="fa-solid fa-link"></i><span>LangChain</span></div>
+              <div class="skill-chip"><i class="fa-solid fa-diagram-project"></i><span>LangGraph</span></div>
+              <div class="skill-chip"><i class="fa-solid fa-book-open-reader"></i><span>RAG</span></div>
+            </div>
+          </div>
+
+          <!-- Category 3: LLM Tools -->
+          <div class="skill-category-card glass-card reveal-up" style="transition-delay: 120ms;">
+            <div class="skill-card-head">
+              <div class="skill-cat-icon violet">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+              </div>
+              <div>
+                <h3 class="skill-cat-title">LLM Tools</h3>
+                <span class="skill-cat-sub">Model APIs &amp; Ingestion</span>
+              </div>
+              <span class="pulse-indicator" title="Active Domain"></span>
+            </div>
+            <div class="skill-badges-wrap">
+              <div class="skill-chip"><i class="fa-solid fa-bolt"></i><span>Mistral LLM</span></div>
+              <div class="skill-chip"><i class="fa-solid fa-face-smile"></i><span>Hugging Face</span></div>
+              <div class="skill-chip"><i class="fa-solid fa-gem"></i><span>Gemini API</span></div>
+              <div class="skill-chip"><i class="fa-solid fa-vector-square"></i><span>Embeddings</span></div>
+              <div class="skill-chip"><i class="fa-solid fa-file-pdf"></i><span>Document Loaders</span></div>
+            </div>
+          </div>
+
+          <!-- Category 4: Vector Databases -->
+          <div class="skill-category-card glass-card reveal-up" style="transition-delay: 180ms;">
+            <div class="skill-card-head">
+              <div class="skill-cat-icon cyan">
+                <i class="fa-solid fa-database"></i>
+              </div>
+              <div>
+                <h3 class="skill-cat-title">Vector Databases</h3>
+                <span class="skill-cat-sub">Indexing &amp; Similarity Search</span>
+              </div>
+              <span class="pulse-indicator" title="Active Domain"></span>
+            </div>
+            <div class="skill-badges-wrap">
+              <div class="skill-chip"><i class="fa-solid fa-cubes"></i><span>ChromaDB</span></div>
+              <div class="skill-chip"><i class="fa-solid fa-magnifying-glass-chart"></i><span>Semantic Search</span></div>
+              <div class="skill-chip"><i class="fa-solid fa-arrows-to-circle"></i><span>Vector Retrieval</span></div>
+            </div>
+          </div>
+
+          <!-- Category 5: Machine Learning -->
+          <div class="skill-category-card glass-card reveal-up" style="transition-delay: 240ms;">
+            <div class="skill-card-head">
+              <div class="skill-cat-icon blue">
+                <i class="fa-solid fa-chart-network"></i>
+              </div>
+              <div>
+                <h3 class="skill-cat-title">Machine Learning</h3>
+                <span class="skill-cat-sub">Predictive Modeling &amp; Evaluation</span>
+              </div>
+              <span class="pulse-indicator" title="Active Domain"></span>
+            </div>
+            <div class="skill-badges-wrap">
+              <div class="skill-chip"><i class="fa-solid fa-cogs"></i><span>Scikit-learn</span></div>
+              <div class="skill-chip"><i class="fa-solid fa-chart-line"></i><span>Linear Regression</span></div>
+              <div class="skill-chip"><i class="fa-solid fa-bezier-curve"></i><span>Logistic Regression</span></div>
+              <div class="skill-chip"><i class="fa-solid fa-tags"></i><span>Classification</span></div>
+              <div class="skill-chip"><i class="fa-solid fa-arrow-trend-up"></i><span>Regression</span></div>
+              <div class="skill-chip"><i class="fa-solid fa-sliders"></i><span>Feature Engineering</span></div>
+              <div class="skill-chip"><i class="fa-solid fa-gauge-high"></i><span>Model Evaluation</span></div>
+            </div>
+          </div>
+
+          <!-- Category 6: Data Science -->
+          <div class="skill-category-card glass-card reveal-up" style="transition-delay: 300ms;">
+            <div class="skill-card-head">
+              <div class="skill-cat-icon violet">
+                <i class="fa-solid fa-chart-pie"></i>
+              </div>
+              <div>
+                <h3 class="skill-cat-title">Data Science</h3>
+                <span class="skill-cat-sub">Analytics, Visualization &amp; EDA</span>
+              </div>
+              <span class="pulse-indicator" title="Active Domain"></span>
+            </div>
+            <div class="skill-badges-wrap">
+              <div class="skill-chip"><i class="fa-solid fa-table"></i><span>Pandas</span></div>
+              <div class="skill-chip"><i class="fa-solid fa-border-all"></i><span>NumPy</span></div>
+              <div class="skill-chip"><i class="fa-solid fa-chart-column"></i><span>Matplotlib</span></div>
+              <div class="skill-chip"><i class="fa-solid fa-water"></i><span>Seaborn</span></div>
+              <div class="skill-chip"><i class="fa-solid fa-square-root-variable"></i><span>Statistics</span></div>
+              <div class="skill-chip"><i class="fa-solid fa-magnifying-glass"></i><span>EDA</span></div>
+              <div class="skill-chip"><i class="fa-solid fa-filter"></i><span>Data Preprocessing</span></div>
+            </div>
+          </div>
+
+          <!-- Category 7: Backend & Tools -->
+          <div class="skill-category-card glass-card skill-card-wide reveal-up" style="transition-delay: 360ms;">
+            <div class="skill-card-head">
+              <div class="skill-cat-icon cyan">
+                <i class="fa-solid fa-server"></i>
+              </div>
+              <div>
+                <h3 class="skill-cat-title">Backend &amp; Tools</h3>
+                <span class="skill-cat-sub">APIs, App Deployment, Containerization &amp; Version Control</span>
+              </div>
+              <span class="pulse-indicator" title="Active Domain"></span>
+            </div>
+            <div class="skill-badges-wrap">
+              <div class="skill-chip"><i class="fa-solid fa-bolt-lightning"></i><span>FastAPI</span></div>
+              <div class="skill-chip"><i class="fa-solid fa-window-maximize"></i><span>Streamlit</span></div>
+              <div class="skill-chip"><i class="fa-brands fa-docker"></i><span>Docker</span></div>
+              <div class="skill-chip"><i class="fa-brands fa-git-alt"></i><span>Git</span></div>
+              <div class="skill-chip"><i class="fa-brands fa-github"></i><span>GitHub</span></div>
+              <div class="skill-chip"><i class="fa-solid fa-database"></i><span>MySQL</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         8. PROFESSIONAL EXPERIENCE & 10. EDUCATION TIMELINE SECTION
+         =================================================================== -->
+    <section id="experience" class="section section-spy">
+      <div class="container">
+        <div class="dual-timeline-grid">
+          <!-- Column 1: Professional Experience -->
+          <div class="timeline-column reveal-up">
+            <div class="section-header section-header-left">
+              <span class="section-eyebrow"><i class="fa-solid fa-briefcase"></i> Career Journey</span>
+              <h2 class="section-title">Professional <span class="text-gradient">Experience</span></h2>
+            </div>
+
+            <div class="timeline-track">
+              <article class="timeline-item glass-card">
+                <div class="timeline-marker active-marker" aria-hidden="true"></div>
+                <div class="timeline-header">
+                  <span class="timeline-date">
+                    <i class="fa-regular fa-calendar"></i>
+                    July 2026 – Present
+                  </span>
+                  <span class="timeline-status-badge">Current Role</span>
+                </div>
+                <h3 class="timeline-role">AI Engineer</h3>
+                <div class="timeline-org">
+                  <i class="fa-solid fa-building"></i>
+                  <span>Swenta Solutions</span>
+                </div>
+                <ul class="timeline-list">
+                  <li>Working as an AI Engineer, applying Python and AI development skills to practical engineering tasks.</li>
+                  <li>Involved in AI-related development and technical problem-solving as part of professional experience.</li>
+                </ul>
+                <div class="timeline-tags">
+                  <span>Python</span>
+                  <span>AI Engineering</span>
+                  <span>Generative AI</span>
+                  <span>Problem Solving</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Column 2: Education -->
+          <div id="education" class="timeline-column reveal-up" style="transition-delay: 120ms;">
+            <div class="section-header section-header-left">
+              <span class="section-eyebrow"><i class="fa-solid fa-graduation-cap"></i> Academic Foundation</span>
+              <h2 class="section-title">Academic <span class="text-gradient">Education</span></h2>
+            </div>
+
+            <div class="timeline-track">
+              <article class="timeline-item glass-card">
+                <div class="timeline-marker edu-marker" aria-hidden="true"></div>
+                <div class="timeline-header">
+                  <span class="timeline-date">
+                    <i class="fa-regular fa-calendar-check"></i>
+                    2026
+                  </span>
+                  <span class="timeline-edu-badge">Undergraduate Degree</span>
+                </div>
+                <h3 class="timeline-role">B.Sc. in Biotechnology</h3>
+                <div class="timeline-org">
+                  <i class="fa-solid fa-building-columns"></i>
+                  <span>Elphinstone College, Mumbai</span>
+                </div>
+                <p class="timeline-edu-note">
+                  Built a strong analytical, scientific research, and quantitative foundation in Mumbai, pairing experimental methodology with statistical analysis, data science, and AI engineering.
+                </p>
+                <div class="timeline-tags">
+                  <span>Scientific Research</span>
+                  <span>Biostatistics</span>
+                  <span>Analytical Thinking</span>
+                  <span>Mumbai, India</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         9. FEATURED PROJECTS SECTION
+         =================================================================== -->
+    <section id="projects" class="section section-alt section-spy">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-eyebrow"><i class="fa-solid fa-code-branch"></i> Engineered Systems</span>
+          <h2 class="section-title">Featured <span class="text-gradient">Projects</span></h2>
+          <p class="section-subtitle">Hands-on systems spanning Multi-Agent AI workflows, Retrieval-Augmented Generation, MLOps batch pipelines, and Predictive Machine Learning.</p>
+        </div>
+
+        <!-- Project Category Filter Controls -->
+        <div class="project-filters reveal-up" role="tablist" aria-label="Filter projects by domain">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Projects (4)</button>
+          <button type="button" class="filter-btn" data-filter="agentic" role="tab" aria-selected="false">Agentic &amp; GenAI</button>
+          <button type="button" class="filter-btn" data-filter="rag" role="tab" aria-selected="false">RAG &amp; Vector DB</button>
+          <button type="button" class="filter-btn" data-filter="mlops" role="tab" aria-selected="false">MLOps &amp; Machine Learning</button>
+        </div>
+
+        <!-- Featured Projects Grid -->
+        <div class="projects-grid">
+          <!-- Project 1: ResearchMind AI -->
+          <article class="project-card glass-card reveal-up" data-category="agentic" data-project-id="researchmind">
+            <div class="project-visual">
+              <img src="assets/images/project-researchmind.jpg" alt="ResearchMind AI Multi-Agent Research Assistant interface visualization" class="project-img" loading="lazy" />
+              <div class="project-visual-overlay">
+                <span class="project-domain-tag"><i class="fa-solid fa-robot"></i> Multi-Agent AI</span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">ResearchMind AI – Multi-Agent Research Assistant</h3>
+              <p class="project-description">
+                Built a multi-agent research assistant using Python, LangChain, and Tavily web search integration.
+              </p>
+
+              <div class="project-features-box">
+                <h4 class="features-heading">Key Capabilities</h4>
+                <ul class="project-features-list">
+                  <li><i class="fa-solid fa-check"></i> Automated web searching.</li>
+                  <li><i class="fa-solid fa-check"></i> Webpage extraction.</li>
+                  <li><i class="fa-solid fa-check"></i> AI-powered writing.</li>
+                  <li><i class="fa-solid fa-check"></i> Content reviewing.</li>
+                  <li><i class="fa-solid fa-check"></i> Structured research generation.</li>
+                </ul>
+              </div>
+
+              <div class="project-tech-stack">
+                <span class="tech-badge">Python</span>
+                <span class="tech-badge">LangChain</span>
+                <span class="tech-badge">Tavily</span>
+                <span class="tech-badge">Agentic AI</span>
+              </div>
+
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm project-inspect-btn" data-project="researchmind">
+                  <i class="fa-solid fa-expand"></i>
+                  <span>View Project</span>
+                </button>
+                <a href="https://github.com/AmanNishad-ic/researchmind-ai" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm project-repo-link" data-repo-key="researchmind">
+                  <i class="fa-brands fa-github"></i>
+                  <span>GitHub</span>
+                  <i class="fa-solid fa-arrow-up-right-from-square external-mini"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: RAG-Based Document Question Answering System -->
+          <article class="project-card glass-card reveal-up" style="transition-delay: 100ms;" data-category="rag" data-project-id="ragQa">
+            <div class="project-visual">
+              <img src="assets/images/project-rag-qa.jpg" alt="RAG-Based Document Question Answering System vector retrieval visualization" class="project-img" loading="lazy" />
+              <div class="project-visual-overlay">
+                <span class="project-domain-tag cyan"><i class="fa-solid fa-magnifying-glass-chart"></i> RAG Architecture</span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">RAG-Based Document Question Answering System</h3>
+              <p class="project-description">
+                Built a Retrieval-Augmented Generation application using Python, LangChain, Mistral LLM, and ChromaDB.
+              </p>
+
+              <div class="project-features-box">
+                <h4 class="features-heading">Key Capabilities</h4>
+                <ul class="project-features-list two-col-features">
+                  <li><i class="fa-solid fa-check"></i> PDF document processing.</li>
+                  <li><i class="fa-solid fa-check"></i> Text chunking.</li>
+                  <li><i class="fa-solid fa-check"></i> Embeddings generation.</li>
+                  <li><i class="fa-solid fa-check"></i> Semantic search.</li>
+                  <li><i class="fa-solid fa-check"></i> Vector-based retrieval.</li>
+                  <li><i class="fa-solid fa-check"></i> MMR retrieval.</li>
+                  <li><i class="fa-solid fa-check"></i> Context-aware AI answers.</li>
+                </ul>
+              </div>
+
+              <div class="project-tech-stack">
+                <span class="tech-badge">Python</span>
+                <span class="tech-badge">LangChain</span>
+                <span class="tech-badge">Mistral</span>
+                <span class="tech-badge">ChromaDB</span>
+                <span class="tech-badge">RAG</span>
+              </div>
+
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm project-inspect-btn" data-project="ragQa">
+                  <i class="fa-solid fa-expand"></i>
+                  <span>View Project</span>
+                </button>
+                <a href="https://github.com/AmanNishad-ic/agentic-ai" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm project-repo-link" data-repo-key="ragQa">
+                  <i class="fa-brands fa-github"></i>
+                  <span>GitHub</span>
+                  <i class="fa-solid fa-arrow-up-right-from-square external-mini"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: MLOps-Style Batch Processing Pipeline -->
+          <article class="project-card glass-card reveal-up" data-category="mlops" data-project-id="mlopsPipeline">
+            <div class="project-visual">
+              <img src="assets/images/project-mlops-pipeline.jpg" alt="MLOps-Style Batch Processing Pipeline containerized architecture visualization" class="project-img" loading="lazy" />
+              <div class="project-visual-overlay">
+                <span class="project-domain-tag violet"><i class="fa-solid fa-cubes"></i> MLOps Pipeline</span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">MLOps-Style Batch Processing Pipeline</h3>
+              <p class="project-description">
+                Developed an end-to-end batch processing pipeline using Python, Pandas, NumPy, and YAML-based configurations.
+              </p>
+
+              <div class="project-features-box">
+                <h4 class="features-heading">Key Capabilities</h4>
+                <ul class="project-features-list two-col-features">
+                  <li><i class="fa-solid fa-check"></i> Automated data ingestion.</li>
+                  <li><i class="fa-solid fa-check"></i> Data cleaning and transformation.</li>
+                  <li><i class="fa-solid fa-check"></i> Data validation.</li>
+                  <li><i class="fa-solid fa-check"></i> Logging and error handling.</li>
+                  <li><i class="fa-solid fa-check"></i> Metrics tracking.</li>
+                  <li><i class="fa-solid fa-check"></i> Docker containerization.</li>
+                </ul>
+              </div>
+
+              <div class="project-tech-stack">
+                <span class="tech-badge">Python</span>
+                <span class="tech-badge">Pandas</span>
+                <span class="tech-badge">NumPy</span>
+                <span class="tech-badge">YAML</span>
+                <span class="tech-badge">Docker</span>
+                <span class="tech-badge">GitHub</span>
+              </div>
+
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm project-inspect-btn" data-project="mlopsPipeline">
+                  <i class="fa-solid fa-expand"></i>
+                  <span>View Project</span>
+                </button>
+                <a href="https://github.com/AmanNishad-ic/mlops_batch_job-" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm project-repo-link" data-repo-key="mlopsPipeline">
+                  <i class="fa-brands fa-github"></i>
+                  <span>GitHub</span>
+                  <i class="fa-solid fa-arrow-up-right-from-square external-mini"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Car Price Prediction – Machine Learning -->
+          <article class="project-card glass-card reveal-up" style="transition-delay: 100ms;" data-category="mlops" data-project-id="carPricePrediction">
+            <div class="project-visual">
+              <img src="assets/images/project-car-ml.jpg" alt="Car Price Prediction Machine Learning regression visualization" class="project-img" loading="lazy" />
+              <div class="project-visual-overlay">
+                <span class="project-domain-tag blue"><i class="fa-solid fa-chart-line"></i> Machine Learning</span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">Car Price Prediction – Machine Learning</h3>
+              <p class="project-description">
+                Developed a Linear Regression model using Python, Pandas, and Scikit-learn.
+              </p>
+
+              <div class="project-features-box">
+                <h4 class="features-heading">Key Capabilities</h4>
+                <ul class="project-features-list two-col-features">
+                  <li><i class="fa-solid fa-check"></i> Data preprocessing.</li>
+                  <li><i class="fa-solid fa-check"></i> Feature engineering.</li>
+                  <li><i class="fa-solid fa-check"></i> Categorical encoding.</li>
+                  <li><i class="fa-solid fa-check"></i> Model evaluation.</li>
+                </ul>
+              </div>
+
+              <!-- Verified Model Performance Metrics -->
+              <div class="project-metrics-bar" aria-label="Model Evaluation Metrics">
+                <div class="metric-pill">
+                  <span class="metric-name">R&sup2; Score</span>
+                  <span class="metric-val">0.8045</span>
+                </div>
+                <div class="metric-pill">
+                  <span class="metric-name">MAE</span>
+                  <span class="metric-val">0.2596</span>
+                </div>
+                <div class="metric-pill">
+                  <span class="metric-name">RMSE</span>
+                  <span class="metric-val">0.3502</span>
+                </div>
+              </div>
+
+              <div class="project-tech-stack">
+                <span class="tech-badge">Python</span>
+                <span class="tech-badge">Pandas</span>
+                <span class="tech-badge">Scikit-learn</span>
+                <span class="tech-badge">NumPy</span>
+                <span class="tech-badge">Machine Learning</span>
+              </div>
+
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm project-inspect-btn" data-project="carPricePrediction">
+                  <i class="fa-solid fa-expand"></i>
+                  <span>View Project</span>
+                </button>
+                <a href="https://github.com/AmanNishad-ic" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm project-repo-link" data-repo-key="carPricePrediction">
+                  <i class="fa-brands fa-github"></i>
+                  <span>GitHub</span>
+                  <i class="fa-solid fa-arrow-up-right-from-square external-mini"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         11. CONTACT SECTION
+         =================================================================== -->
+    <section id="contact" class="section section-spy">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-eyebrow"><i class="fa-regular fa-paper-plane"></i> Get In Touch</span>
+          <h2 class="section-title">Let's Build Something <span class="text-gradient">Intelligent Together.</span></h2>
+          <p class="section-subtitle">
+            I'm open to opportunities involving Generative AI, Agentic AI, AI Engineering, and Python development.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left Column: Direct Contact Cards -->
+          <div class="contact-info-panel reveal-up">
+            <div class="contact-card glass-card">
+              <div class="contact-icon-box blue">
+                <i class="fa-regular fa-envelope"></i>
+              </div>
+              <div class="contact-card-content">
+                <span class="contact-label">Email Address</span>
+                <a href="mailto:amannishad.ic@gmail.com" class="contact-value">amannishad.ic@gmail.com</a>
+              </div>
+              <button type="button" id="copy-email-btn" class="icon-action-btn" data-copy="amannishad.ic@gmail.com" aria-label="Copy email address" title="Copy email">
+                <i class="fa-regular fa-copy"></i>
+              </button>
+            </div>
+
+            <div class="contact-card glass-card">
+              <div class="contact-icon-box cyan">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div class="contact-card-content">
+                <span class="contact-label">Phone</span>
+                <a href="tel:+917317851574" class="contact-value">+91 7317851574</a>
+              </div>
+              <a href="tel:+917317851574" class="icon-action-btn" aria-label="Call Aman Nishad" title="Call +91 7317851574">
+                <i class="fa-solid fa-phone-arrow-up-right"></i>
+              </a>
+            </div>
+
+            <div class="contact-card glass-card">
+              <div class="contact-icon-box violet">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div class="contact-card-content">
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Mumbai, India</span>
+              </div>
+            </div>
+
+            <div class="contact-socials-card glass-card">
+              <h3 class="contact-socials-title">Professional Profiles</h3>
+              <p class="contact-socials-sub">Explore my repositories on GitHub or connect with me directly on LinkedIn.</p>
+              <div class="contact-socials-row">
+                <a href="https://github.com/AmanNishad-ic" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                  <i class="fa-brands fa-github"></i>
+                  <span>GitHub</span>
+                  <i class="fa-solid fa-arrow-up-right-from-square external-mini"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/aman-nishad-6a0439414/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                  <span>LinkedIn</span>
+                  <i class="fa-solid fa-arrow-up-right-from-square external-mini"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Functional Mailto Contact Form -->
+          <div class="contact-form-panel glass-card reveal-up" style="transition-delay: 120ms;">
+            <div class="form-header">
+              <h3 class="form-title">Send a Direct Message</h3>
+              <p class="form-subtitle">Fill out the details below to launch a pre-addressed email to <strong>amannishad.ic@gmail.com</strong>.</p>
+            </div>
+
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-row-two">
+                <div class="form-group">
+                  <label for="sender-name" class="form-label">Name <span class="required">*</span></label>
+                  <input type="text" id="sender-name" name="name" class="form-input" placeholder="Your full name" required autocomplete="name" />
+                </div>
+
+                <div class="form-group">
+                  <label for="sender-email" class="form-label">Email <span class="required">*</span></label>
+                  <input type="email" id="sender-email" name="email" class="form-input" placeholder="you@company.com" required autocomplete="email" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="message-subject" class="form-label">Subject <span class="required">*</span></label>
+                <input type="text" id="message-subject" name="subject" class="form-input" placeholder="AI Engineer Opportunity / Project Collaboration" required />
+              </div>
+
+              <div class="form-group">
+                <label for="message-body" class="form-label">Message <span class="required">*</span></label>
+                <textarea id="message-body" name="message" rows="5" class="form-input form-textarea" placeholder="Hi Aman, I'd love to discuss an AI Engineering role or collaboration..." required></textarea>
+              </div>
+
+              <div id="form-feedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
+
+              <div class="form-submit-row">
+                <button type="submit" class="btn btn-primary btn-full">
+                  <i class="fa-regular fa-paper-plane"></i>
+                  <span>Compose Email via Mail Client</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       12. PREMIUM FOOTER
+       ===================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <a href="#home" class="nav-brand footer-brand">
+            <span class="brand-emblem" aria-hidden="true">
+              <i class="fa-solid fa-microchip"></i>
+            </span>
+            <span class="brand-text">AMAN <span class="brand-accent">NISHAD</span></span>
+          </a>
+          <p class="footer-tagline">AI Engineer | Generative AI | Agentic AI</p>
+          <p class="footer-location"><i class="fa-solid fa-location-dot"></i> Mumbai, India</p>
+        </div>
+
+        <div class="footer-nav-col">
+          <h4 class="footer-heading">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-connect-col">
+          <h4 class="footer-heading">Connect &amp; Profiles</h4>
+          <div class="footer-social-icons">
+            <a href="https://github.com/AmanNishad-ic" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/aman-nishad-6a0439414/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="mailto:amannishad.ic@gmail.com" class="social-icon-btn" aria-label="Email Aman Nishad">
+              <i class="fa-regular fa-envelope"></i>
+            </a>
+          </div>
+          <a href="mailto:amannishad.ic@gmail.com" class="footer-email-link">amannishad.ic@gmail.com</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright-text">
+          &copy; <span id="current-year">2026</span> Aman Nishad. All rights reserved.
+        </p>
+        <a href="assets/resume/Aman_Nishad_Resume.pdf" download="Aman_Nishad_Resume.pdf" class="footer-resume-link">
+          <i class="fa-solid fa-file-pdf"></i> Download Resume (PDF)
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       PROJECT ARCHITECTURE INSPECTOR MODAL
+       ===================================================================== -->
+  <div id="project-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-project-title" hidden>
+    <div class="modal-container glass-card">
+      <button type="button" id="modal-close-btn" class="modal-close-btn" aria-label="Close project details">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="modal-visual-banner">
+        <img id="modal-project-img" src="assets/images/project-researchmind.jpg" alt="Project visualization" class="modal-img" />
+        <span id="modal-project-category" class="project-domain-tag">Multi-Agent AI</span>
+      </div>
+
+      <div class="modal-content-body">
+        <h3 id="modal-project-title" class="modal-title">Project Title</h3>
+        <p id="modal-project-desc" class="modal-desc"></p>
+
+        <div id="modal-metrics-section" class="modal-metrics-section" hidden>
+          <h4 class="modal-subheading">Evaluation Metrics</h4>
+          <div id="modal-metrics-grid" class="project-metrics-bar"></div>
+        </div>
+
+        <div class="modal-features-section">
+          <h4 class="modal-subheading">Engineering Features &amp; Architecture</h4>
+          <ul id="modal-project-features" class="project-features-list"></ul>
+        </div>
+
+        <div class="modal-tech-section">
+          <h4 class="modal-subheading">Technologies Used</h4>
+          <div id="modal-project-tech" class="project-tech-stack"></div>
+        </div>
+
+        <div class="modal-footer-actions">
+          <a id="modal-github-btn" href="https://github.com/AmanNishad-ic" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <i class="fa-brands fa-github"></i>
+            <span id="modal-github-label">Open GitHub Repository</span>
+            <i class="fa-solid fa-arrow-up-right-from-square external-mini"></i>
+          </a>
+          <button type="button" id="modal-secondary-close" class="btn btn-secondary">Close Window</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast-notification" class="toast-notification" role="status" aria-live="polite" hidden>
+    <i class="fa-solid fa-circle-check toast-icon"></i>
+    <span id="toast-message">Copied to clipboard!</span>
+  </div>
+
+  <!-- Back-to-Top Floating Button -->
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Scroll back to top" title="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Main JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>
